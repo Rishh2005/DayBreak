@@ -1,0 +1,31 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python / FastAPI / Worker
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Local databases & runtime data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+backend/data/
+
+# Secrets & OAuth credentials (never commit)
+secrets/
+*credentials*.json
+*token*.json
+*service-account*.json
+*.pem
+*.key
